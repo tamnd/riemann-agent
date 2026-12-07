@@ -3,7 +3,7 @@ module github.com/tamnd/riemann-agent
 go 1.27.3
 
 require (
-	github.com/anthropics/anthropic-sdk-go/v2 v2.13.0
+	github.com/anthropics/anthropic-sdk-go/v2 v2.15.0
 	github.com/tamnd/math2-agent v0.6.33
 	go.yaml.in/yaml/v3 v3.0.6
 )
